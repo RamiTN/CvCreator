@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" prefHeight="400.0" prefWidth="600.0">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: #f0f0f0;">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <Label text="CvCreator Dashboard" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Logout"/>
+        </HBox>
+    </top>
+    
+    <left>
+        <VBox spacing="10" alignment="TOP_CENTER" style="-fx-border-color: #cccccc; -fx-border-width: 0 1 0 0;">
+            <padding><Insets top="20" right="10" bottom="20" left="10"/></padding>
+            <Button text="Create New CV" prefWidth="120"/>
+            <Button text="My CVs" prefWidth="120"/>
+            <Button text="Profile" prefWidth="120"/>
+        </VBox>
+    </left>
+    
+    <center>
+        <VBox spacing="20" alignment="CENTER">
+            <Label text="Welcome to your Dashboard!" style="-fx-font-size: 20px;"/>
+            <Label text="Select an option from the left menu to get started."/>
+        </VBox>
+    </center>
+</BorderPane>

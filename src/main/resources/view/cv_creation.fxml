@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CVController">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+    <Label text="Create Your CV" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    
+    <Label fx:id="statusLabel" textFill="blue" wrapText="true"/>
+
+    <TextField fx:id="titleField" promptText="CV Title (e.g., Software Engineer)"/>
+    <TextArea fx:id="descriptionArea" promptText="Describe your experience and skills..." prefRowCount="5" wrapText="true"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Save CV" onAction="#handleCreateCV" prefWidth="120"/>
+        <Button text="Get AI Suggestions" onAction="#handleGenerateSuggestions" prefWidth="150"/>
+    </HBox>
+</VBox>
